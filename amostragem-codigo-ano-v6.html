@@ -1429,8 +1429,8 @@
             });
 
             const wb = XLSX.utils.book_new();
-            XLSX.utils.book_append_sheet(wb, wsTrios, "Trios_Distintos_e_Situacao");
-            XLSX.utils.book_append_sheet(wb, wsEntrada, "Planilha_ELim_e_Amostras");
+            XLSX.utils.book_append_sheet(wb, wsTrios, "Trios_Distintos_Situacao");
+            XLSX.utils.book_append_sheet(wb, wsEntrada, "Planilha_ELim_Amostras");
 
             const seedSuffix = currentSeedUsed ? `_${currentSeedUsed.replace(/[^a-zA-Z0-9_-]/g, "_")}` : "";
             const dbSuffix = ref ? `_${ref.fileSlug.replace(/[^a-zA-Z0-9_-]/g, "_")}` : "";
